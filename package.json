@@ -49,6 +49,6 @@
     "markdownlint-cli2": "^0.22.0",
     "stylelint": "^17.6.0",
     "stylelint-declaration-strict-value": "^1.11.1",
-    "wrangler": "^4.77.0"
+    "wrangler": "^4.103.0"
   }
 }
